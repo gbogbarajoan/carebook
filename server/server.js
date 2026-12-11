@@ -5,6 +5,8 @@ import authRoutes from "./routes/authRoutes.js"
 import cors from "cors";
 import doctorRoutes from './routes/doctorRoutes.js';
 import appointmentRoutes from './routes/appointmentRoutes.js';
+import adminRoutes from "./routes/adminRoutes.js"
+import paymentRoutes from "./routes/paymentRoutes.js"
 
 
 
@@ -26,6 +28,12 @@ app.use("/api/doctors", doctorRoutes);
 
 // This route will handle all doctors appointment endpoints
 app.use("/api/appointments", appointmentRoutes);
+
+// this route will handle all admin endpoints
+app.use("/api/admin", adminRoutes);
+
+// this route will handle all payment endpoints
+app.use("/api/payments", paymentRoutes);
 
 // test home route
 app.get("/", (req, res) => res.json("Helloooo"));
